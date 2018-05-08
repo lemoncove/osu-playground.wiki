@@ -1,1 +1,1 @@
-Welcome to the osu-playground wiki!
+Welcome to the osu!Playground wiki. This contains documentation for the application's scripting system.
