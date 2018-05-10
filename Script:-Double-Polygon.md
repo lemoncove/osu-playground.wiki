@@ -46,7 +46,6 @@ function update() {
 
     var newCenter = subtract(basePoint, new Vector2(newRadius, 0));
     newCenter = rotate(newCenter, basePoint, sideAngle);
-
     newCenter = rotate(newCenter, basePoint, radiusAngle);
 
     for (var i = 0; i < minorSideCount + 1; i++) {
