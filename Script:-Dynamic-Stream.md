@@ -1,3 +1,5 @@
+![](https://i.imgur.com/DcfmKYD.png)
+
 ```javascript
 function start() {
 	var circleCount = Playground.AddInt('circleCount', 5);
