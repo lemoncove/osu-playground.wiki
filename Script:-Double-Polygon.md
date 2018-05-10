@@ -36,8 +36,8 @@ function update() {
         points.push(rotate(basePoint, baseCenter, offset + i * 2 * Math.PI / ngon));
     }
 
-    var previousPoint = points[points.length - 2];
     basePoint = points[points.length - 1];
+    var previousPoint = points[points.length - 2];
 
     var radiusAngle = ((ngon - 2) * (Math.PI / 2)) / ngon;
     var sideAngle = Math.atan2(basePoint.y - previousPoint.y, basePoint.x - previousPoint.x);
