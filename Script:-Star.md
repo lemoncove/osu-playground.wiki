@@ -1,3 +1,5 @@
+![](https://i.imgur.com/HvRc63D.png)
+
 ```javascript
 function start() {
 	var center = Playground.AddVector2('center', new Vector2(Playground.PLAYFIELD_WIDTH / 2, Playground.PLAYFIELD_HEIGHT / 2));
