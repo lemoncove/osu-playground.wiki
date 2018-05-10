@@ -39,7 +39,7 @@ function update() {
     basePoint = points[points.length - 1];
     var previousPoint = points[points.length - 2];
 
-    var radiusAngle = ((ngon - 2) * (Math.PI / 2)) / ngon;
+    var radiusAngle = (Math.PI - (Math.PI / ngon)) / 2;
     var sideAngle = Math.atan2(basePoint.y - previousPoint.y, basePoint.x - previousPoint.x);
 
     var newRadius = baseRadius * radiusMultiplier;
