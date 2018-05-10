@@ -31,3 +31,7 @@ osu!Playground uses [Jint](https://github.com/sebastienros/jint) for JavaScript 
 `rotate(point, around, angle)`
 
 > Rotates the `Vector2` `point` around the `Vector2` `around` by `angle` radians.
+
+`normalize(v)`
+
+> Normalizes the `Vector2` `v` to have a length of 1.
