@@ -30,7 +30,7 @@ function update() {
 
     var points = [];
 
-    var basePoint = add(baseCenter, new Vector2(0, baseRadius));
+    var basePoint = add(baseCenter, new Vector2(baseRadius, 0));
     var offset = rotation / 180 * Math.PI;
     for (var i = 0; i < majorSideCount + 1; i++) {
         points.push(rotate(basePoint, baseCenter, offset + i * 2 * Math.PI / ngon));
