@@ -113,7 +113,7 @@ Here's what happens, in order:
 * 2 → Is `i` less than 3? (no, `i` == 3)
 * Exit the loop and continue with the code.
 
-Notice that cool things are done four times, once for each value of `i` starting from 0 until 3; that's 0, 1, and 2.
+Notice that cool things are done three times, once for each value of `i` starting from 0 until 3; that's 0, 1, and 2.
 
 Note that all four parts of the for loop are nothing more than expressions on their own, so they can be replaced with anything. For example, we can use this:
 
