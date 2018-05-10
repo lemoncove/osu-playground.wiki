@@ -39,9 +39,15 @@ function update() {
     var previousPoint = points[points.length - 2];
     basePoint = points[points.length - 1];
 
-    var angle = Math.atan2(basePoint.y - previousPoint.y, basePoint.x - previousPoint.x);
+    var radiusAngle = ((ngon - 2) * (Math.PI / 2)) / ngon;
+    var sideAngle = Math.atan2(basePoint.y - previousPoint.y, basePoint.x - previousPoint.x);
 
-    var newCenter = rotate(subtract(basePoint, new Vector2(radiusMultiplier * baseRadius, 0)), basePoint, angle + Math.PI / 2);
+    var newRadius = baseRadius * radiusMultiplier;
+
+    var newCenter = subtract(basePoint, new Vector2(newRadius, 0));
+    newCenter = rotate(newCenter, basePoint, sideAngle);
+
+    newCenter = rotate(newCenter, basePoint, radiusAngle);
 
     for (var i = 0; i < minorSideCount + 1; i++) {
         points.push(rotate(basePoint, newCenter, i * 2 * Math.PI / -ngon));
