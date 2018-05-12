@@ -32,25 +32,33 @@
 
 > Creates a bindable `Vector2` value with the name `name` and default value `input`.
 
+`AddChoice(name, input)`
+
+> Creates a bindable string value with the name `name` and default value `input`.
+
 | Note |
 | :--- |
 | The `min` and `max` values in these functions can be either numbers or other bindable values. | 
 
 `AddOptionFloat(variable, name, precision, min, max)`
 
-> Binds a bindable floating point value to an option in the options panel with the label `label` and minimum and maximum values of `min` and `max`. The value is stored to `precision` decimal places.
+> Binds a bindable floating point value to an option in the options panel with the label `name` and minimum and maximum values of `min` and `max`. The value is stored to `precision` decimal places.
 
 `AddOptionInt(variable, name, min, max)`
 
-> Binds a bindable integer value to an option in the options panel with the label `label` and minimum and maximum values of `min` and `max`.
+> Binds a bindable integer value to an option in the options panel with the label `name` and minimum and maximum values of `min` and `max`.
 
 `AddOptionBool(variable, name)`
 
-> Binds a bindable boolean value to an option in the options panel with the label `label`. 
+> Binds a bindable boolean value to an option in the options panel with the label `name`. 
 
 `AddOptionVector2(variable, name)`
 
-> Binds a bindable `Vector2` value to an option in the options panel with the label `label` as well as a handle to manipulate the value.
+> Binds a bindable `Vector2` value to an option in the options panel with the label `name` as well as a handle to manipulate the value.
+
+`AddOptionChoice(variable, name, values)`
+
+> Binds a bindable string value to an dropdown in the options panel with the label `name` with the options in the array `values`.
 
 `GetValueFloat(name)`
 
@@ -67,6 +75,10 @@
 `GetValueVector2(name)`
 
 > Gets the value of a bindable `Vector2` variable by its name.
+
+`GetValueChoice(name)`
+
+> Gets the value of a bindable string variable by its name.
 
 | Note |
 | :--- |
