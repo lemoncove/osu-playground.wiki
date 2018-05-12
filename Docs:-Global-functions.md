@@ -2,6 +2,12 @@ osu!Playground uses [Jint](https://github.com/sebastienros/jint) for JavaScript 
 
 ---
 
+## Properties
+
+`Math.PHI`
+
+> Defined as (1 + sqrt(5)) / 2, known as the "golden ratio," approximately 1.618.
+
 ## Methods
 
 `Math.lerp(v0, v1, t)`
@@ -35,3 +41,7 @@ osu!Playground uses [Jint](https://github.com/sebastienros/jint) for JavaScript 
 `normalize(v)`
 
 > Normalizes the `Vector2` `v` to have a length of 1.
+
+`lerp(from, to, t)`
+
+> Returns the linearly-interpolated `Vector2` between `Vector2` `v0` and `Vector2` `v1` by `t`.
