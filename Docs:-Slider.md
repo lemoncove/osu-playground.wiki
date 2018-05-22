@@ -4,7 +4,7 @@
 
 ## Properties
 
-`Distance`
+`Length`
 
 > The length of the slider in osu!pixels.
 
