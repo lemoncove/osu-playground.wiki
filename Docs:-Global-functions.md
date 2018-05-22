@@ -34,6 +34,10 @@ osu!Playground uses [Jint](https://github.com/sebastienros/jint) for JavaScript 
 
 > Scales the `Vector2` `a` by the number `b`.
 
+`distance(a, b)`
+
+> Returns the distance between the `Vector2` `a` and the `Vector2` `b`.
+
 `rotate(point, around, angle)`
 
 > Rotates the `Vector2` `point` around the `Vector2` `around` by `angle` radians.
