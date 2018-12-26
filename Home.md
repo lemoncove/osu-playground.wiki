@@ -13,3 +13,4 @@ Welcome to the osu!Playground wiki. This contains documentation for the applicat
 [Golden Ratio](https://github.com/Poyo-SSB/osu-playground/wiki/Script:-Golden-Ratio)|Does some weird math stuff.|![](https://i.imgur.com/qsja98j.png)|Poyo
 [Wave](https://github.com/Poyo-SSB/osu-playground/wiki/Script:-Wave)|Creates a perfect wave slider with an arbitrary frequency and amplitude.|![](https://i.imgur.com/mOERtWA.png)|Poyo
 [Spiral](https://github.com/Poyo-SSB/osu-playground/wiki/Script:-Spiral)|Creates spirals.|![](https://i.imgur.com/El2UPMP.png)|Poyo
+[Double Arc](https://github.com/Poyo-SSB/osu-playground/wiki/Script:-Double-Arc)|Creates perfectly-circular double-arc shapes.|![](https://i.imgur.com/KYp9Epn.png)|Poyo
